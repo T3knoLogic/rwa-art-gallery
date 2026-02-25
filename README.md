@@ -1,5 +1,7 @@
 # RWA Art Gallery
 
+**Repository**: [github.com/T3knoLogic/rwa-art-gallery](https://github.com/T3knoLogic/rwa-art-gallery)
+
 RWA (Real World Asset) certified Art Gallery for physical artists. Artists upload digital photos of physical art and mint them as RWA NFTs on Internet Computer (ICRC-37) and Hedera (HIP-412). Built for Web3 marketplace with multi-wallet support.
 
 ## Architecture
