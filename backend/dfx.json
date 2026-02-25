@@ -1,0 +1,50 @@
+{
+  "canisters": {
+    "rwa-nft": {
+      "main": "src/rwa_nft.mo",
+      "type": "motoko",
+      "args": "--incremental-gc",
+      "gzip": true
+    },
+    "rwa-marketplace": {
+      "main": "src/rwa_marketplace.mo",
+      "type": "motoko",
+      "args": "--incremental-gc",
+      "gzip": true,
+      "dependencies": ["rwa-nft"]
+    },
+    "rwa-gallery-backend": {
+      "main": "src/rwa_gallery_backend.mo",
+      "type": "motoko",
+      "args": "--incremental-gc",
+      "gzip": true,
+      "dependencies": ["rwa-nft", "rwa-marketplace"]
+    },
+    "frontend": {
+      "type": "assets",
+      "source": ["../frontend/dist"],
+      "dependencies": ["rwa-gallery-backend"]
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    },
+    "replica": {
+      "subnet_type": "system"
+    }
+  },
+  "dfx": "0.18.0",
+  "version": 1,
+  "networks": {
+    "local": {
+      "bind": "127.0.0.1:8000",
+      "type": "ephemeral"
+    },
+    "ic": {
+      "providers": ["https://ic0.app"],
+      "type": "persistent"
+    }
+  }
+}

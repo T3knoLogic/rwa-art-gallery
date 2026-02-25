@@ -1,0 +1,10 @@
+{
+  "name": "rwa-art-gallery-backend",
+  "version": "0.1.0",
+  "scripts": {
+    "generate": "dfx generate",
+    "deploy": "./deploy.sh",
+    "start": "dfx start --background",
+    "stop": "dfx stop"
+  }
+}
